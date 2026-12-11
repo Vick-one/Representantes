@@ -976,15 +976,289 @@ details .corpo{padding:0 0 16px}
   </div>
 
   <div class="des-tab-panel" id="dt-imgs">
-    <div class="mat-des" id="mat-des" data-mat="nao">
-      <div class="mat-cx">
-        <div>
-          <span class="olho">Material</span>
-          <h2>Imagens dos desafios</h2>
-          <p style="font-size:15px;color:var(--fraca);line-height:1.6;margin:8px 0 0">O material da Semana Black foi encerrado. As imagens dos desafios anteriores n&atilde;o est&atilde;o mais dispon&iacute;veis. Novas imagens ser&atilde;o adicionadas quando houver um novo desafio ativo.</p>
-        </div>
+  <div class="mat-des" id="mat-des" data-mat="sim">
+    <div class="mat-cx">
+      <div>
+        <span class="olho">Material &middot; Natal</span>
+        <h2>Imagens para enviar</h2>
+        <p class="so-com">Pre&ccedil;os conferidos no site em 11/12. Baixe a imagem no celular e mande junto com a mensagem. Toque em Textos prontos para copiar o texto com o seu cupom.</p>
+        <p class="so-sem">As imagens de Natal entram aqui assim que ficarem prontas.</p>
       </div>
     </div>
+
+    <div class="filtro-pecas">
+      <button class="on" onclick="filtrarPecas('todos',this)">Todos <span style="opacity:.55">(22)</span></button>
+      <button onclick="filtrarPecas('natal',this)">Presentes de Natal <span style="opacity:.55">(5)</span></button>
+      <button onclick="filtrarPecas('produtos',this)">Produtos <span style="opacity:.55">(17)</span></button>
+    </div>
+
+    <div class="pecas">
+      <article class="peca vertical" data-cat="natal">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/natal_monte_seu_kit.webp" alt="Monte seu Kit de Natal &#8211; Natal Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Monte seu Kit de Natal</b>
+          <span class="d">2 produtos 15%, 3 produtos 25%, 4 produtos 35%, 5+ produtos 45%.</span>
+          <a class="cta" href="imagens/natal_monte_seu_kit.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('desconto_progressivo')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="natal">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/natal_kit_viagem.webp" alt="Kit Viagem &#8211; Natal Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Kit Viagem</b>
+          <span class="d">De R$638 por R$297 no site. R$267,30 com cupom.</span>
+          <a class="cta" href="imagens/natal_kit_viagem.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('kit_viagem')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="natal">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/natal_kit_3_passos.webp" alt="Kit 3 Passos &#8211; Natal Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Kit 3 Passos</b>
+          <span class="d">De R$421 por R$197 no site. R$177,30 com cupom.</span>
+          <a class="cta" href="imagens/natal_kit_3_passos.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('kit_3_passos')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="natal">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/natal_kit_cliente_premium.webp" alt="Kit Cliente Premium &#8211; Natal Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Kit Cliente Premium</b>
+          <span class="d">De R$785 por R$327 no site. R$294,30 com cupom.</span>
+          <a class="cta" href="imagens/natal_kit_cliente_premium.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('kit_cliente_premium')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="natal">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/natal_guia_presentes.webp" alt="Guia de presentes de Natal &#8211; Natal Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Guia de presentes de Natal</b>
+          <span class="d">Presentes até R$100, R$150, R$200 e R$350.</span>
+          <a class="cta" href="imagens/natal_guia_presentes.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('presentes_natal')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="produtos">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/natal_serum_redutor.webp" alt="Sérum Redutor Instantâneo de Linhas &#8211; Natal Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Sérum Redutor Instantâneo de Linhas</b>
+          <span class="d">De R$197 por R$177 no site. R$159,30 com cupom.</span>
+          <a class="cta" href="imagens/natal_serum_redutor.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('serum_redutor')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="produtos">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/natal_serum_de_olhos.webp" alt="Sérum Revitalizador de Olhos &#8211; Natal Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Sérum Revitalizador de Olhos</b>
+          <span class="d">De R$147 por R$127 no site. R$114,30 com cupom.</span>
+          <a class="cta" href="imagens/natal_serum_de_olhos.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('serum_olhos')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="produtos">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/natal_mascara_de_cilios.webp" alt="Máscara de Cílios Regenerativa &#8211; Natal Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Máscara de Cílios Regenerativa</b>
+          <span class="d">De R$147 por R$117 no site. R$105,30 com cupom.</span>
+          <a class="cta" href="imagens/natal_mascara_de_cilios.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('mascara_cilios')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="produtos">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/natal_colageno.webp" alt="Colágeno + Ácido Hialurônico &#8211; Natal Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Colágeno + Ácido Hialurônico</b>
+          <span class="d">De R$247 por R$187 no site. R$168,30 com cupom.</span>
+          <a class="cta" href="imagens/natal_colageno.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('colageno')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="produtos">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/natal_stick_pes.webp" alt="Stick Reparador para Pés &#8211; Natal Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Stick Reparador para Pés</b>
+          <span class="d">De R$197 por R$167 no site. R$150,30 com cupom.</span>
+          <a class="cta" href="imagens/natal_stick_pes.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('stick_pes')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="produtos">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/natal_tonico_8_em_1.webp" alt="Tônico Essência 8 em 1 &#8211; Natal Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Tônico Essência 8 em 1</b>
+          <span class="d">De R$147 por R$127 no site. R$114,30 com cupom.</span>
+          <a class="cta" href="imagens/natal_tonico_8_em_1.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('tonico_8_em_1')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="produtos">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/natal_mousse_de_limpeza.webp" alt="Mousse de Limpeza Revitalizante &#8211; Natal Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Mousse de Limpeza Revitalizante</b>
+          <span class="d">De R$147 por R$97 no site. R$87,30 com cupom.</span>
+          <a class="cta" href="imagens/natal_mousse_de_limpeza.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('mousse_limpeza')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="produtos">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/natal_pincel_9_em_1.webp" alt="Pincel 9 em 1 Multifuncional &#8211; Natal Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Pincel 9 em 1 Multifuncional</b>
+          <span class="d">De R$147 por R$87 no site. R$78,30 com cupom.</span>
+          <a class="cta" href="imagens/natal_pincel_9_em_1.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('pincel_9_em_1')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="produtos">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/natal_stick_rosa_mauve.webp" alt="Stick Blush Rosa Mauve &#8211; Natal Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Stick Blush Rosa Mauve</b>
+          <span class="d">Blush, batom e sombra. Monte seu kit: até 45%.</span>
+          <a class="cta" href="imagens/natal_stick_rosa_mauve.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('stick_rosa_mauve')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="produtos">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/natal_stick_terracota.webp" alt="Stick Blush Terracota &#8211; Natal Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Stick Blush Terracota</b>
+          <span class="d">Batom, blush, sombra e contorno. Monte seu kit: até 45%.</span>
+          <a class="cta" href="imagens/natal_stick_terracota.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('stick_terracota')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="produtos">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/natal_stick_coral.webp" alt="Stick Blush Coral &#8211; Natal Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Stick Blush Coral</b>
+          <span class="d">Batom, blush e sombra. Monte seu kit: até 45%.</span>
+          <a class="cta" href="imagens/natal_stick_coral.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('stick_coral')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="produtos">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/natal_stick_iluminador_rose.webp" alt="Stick Iluminador Rosê &#8211; Natal Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Stick Iluminador Rosê</b>
+          <span class="d">Glow natural. Monte seu kit: até 45%.</span>
+          <a class="cta" href="imagens/natal_stick_iluminador_rose.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('stick_iluminador_rose')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="produtos">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/natal_stick_marrom_cafe.webp" alt="Stick Contorno Marrom Café &#8211; Natal Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Stick Contorno Marrom Café</b>
+          <span class="d">Contorno, sombra e bronzer. Monte seu kit: até 45%.</span>
+          <a class="cta" href="imagens/natal_stick_marrom_cafe.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('stick_marrom_cafe')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="produtos">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/natal_lapis_batom.webp" alt="Lápis Batom Ultra Precisão &#8211; Natal Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Lápis Batom Ultra Precisão</b>
+          <span class="d">De R$127 por R$97 no site. R$87,30 com cupom.</span>
+          <a class="cta" href="imagens/natal_lapis_batom.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('lapis_batom')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="produtos">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/natal_creme_multicamadas.webp" alt="Creme Antirrugas Multicamadas &#8211; Natal Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Creme Antirrugas Multicamadas</b>
+          <span class="d">Monte seu kit: até 45%.</span>
+          <a class="cta" href="imagens/natal_creme_multicamadas.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('creme_multicamadas')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="produtos">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/natal_stick_fps_50.webp" alt="Stick Hidratante FPS 50 &#8211; Natal Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Stick Hidratante FPS 50</b>
+          <span class="d">Monte seu kit: até 45%.</span>
+          <a class="cta" href="imagens/natal_stick_fps_50.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('stick_fps_50')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="produtos">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/natal_stick_retinol.webp" alt="Stick Rejuvenescedor Noturno &#8211; Natal Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Stick Rejuvenescedor Noturno</b>
+          <span class="d">Monte seu kit: até 45%.</span>
+          <a class="cta" href="imagens/natal_stick_retinol.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('stick_retinol')">Textos prontos</button>
+        </div>
+      </article>
+    </div>
+  </div>
   </div>
 </section>
 
@@ -1477,8 +1751,8 @@ var TX_PECA = {
 "desconto_progressivo": {
 "t": "Monte seu Kit · Desconto progressivo",
 "m": [
-"Quanto mais produto você leva, maior o desconto. Levando 5, sai tudo pela metade. E meu cupom [CUPOM] ainda tira mais 10%. Me chama que eu te ajudo a montar!",
-"Oi, amiga! Tudo bem?\n\nTá valendo muito montar um kit: com 2 produtos já sai 20% mais barato, e com 5 sai pela metade.\n\nMe fala o que você tá precisando que eu te ajudo a escolher. E meu cupom [CUPOM] ainda dá mais 10%.",
+"Quanto mais produto você leva, maior o desconto: com 2 já sai 15% mais barato, e levando 5 ou mais o desconto chega a 45%. E meu cupom [CUPOM] ainda tira mais 10%. Me chama que eu te ajudo a montar!",
+"Oi, amiga! Tudo bem?\n\nTá valendo muito montar um kit na Le Moritz: com 2 produtos sai 15% mais barato, com 3 sai 25%, com 4 sai 35% e com 5 ou mais sai 45%.\n\nDá pra juntar o que você usa com os presentes de Natal. Me fala o que você tá precisando que eu te ajudo a escolher. E meu cupom [CUPOM] ainda dá mais 10%.",
 "Oi, [NOME]! Lembrei de você porque tem promoção. Se tiver acabando algum produto, dá pra repor e juntar com outros, que quanto mais coisa no carrinho, maior o desconto. Quer que eu te ajude?"
 ]
 },
@@ -1712,6 +1986,30 @@ var TX_PECA = {
 "Cuidado por dentro e por fora: colágeno, creme, tônico e stick de retinol num kit só. E meu cupom [CUPOM] tira mais 10%.",
 "Oi, amiga! Olha esse kit da Le Moritz, ele cuida da pele por dentro e por fora.\n\nVem o colágeno pra tomar, e o creme, o tônico e o stick de retinol pra passar.\n\nE meu cupom [CUPOM] dá mais 10%. Te mando o link?",
 "Oi, [NOME]! Já que você toma o colágeno, tem um kit que vem com ele e mais creme, tônico e retinol. Sai mais barato, e meu cupom [CUPOM] ainda tira mais 10%."
+]
+},
+"kit_viagem": {
+"t": "Kit Viagem",
+"m": [
+"Presente de Natal pronto: a nécessaire da Le Moritz já vem com Sérum Redutor, Pincel 9 em 1, Stick FPS 50 e Stick Rosa Mauve. No site está R$297 (era R$638), e meu cupom [CUPOM] tira mais 10%. Me chama!",
+"Oi, amiga! Tudo bem?\n\nJá pensou no presente de Natal? A Le Moritz tem um kit que já vem numa nécessaire, com o sérum redutor, um pincel 9 em 1, o stick FPS 50 e um blush. É só entregar.\n\nNo site está R$297, e com meu cupom [CUPOM] sai por R$267,30. Quer o link?",
+"Oi, [NOME]! Lembrei de você: se quiser dar um presente de Natal, o Kit Viagem já vem na nécessaire com 4 produtos. Meu cupom [CUPOM] ainda tira mais 10%."
+]
+},
+"kit_3_passos": {
+"t": "Kit 3 Passos",
+"m": [
+"Olhos, boca e bochechas prontos com 3 produtos: máscara de cílios, lápis batom vermelho carmim e blush rosa mauve. É o Kit 3 Passos da Le Moritz, R$197 no site (era R$421). Meu cupom [CUPOM] dá mais 10%.",
+"Oi, amiga! Tô vendo os presentes de Natal e lembrei de você.\n\nA Le Moritz tem um kit com 3 produtos que fazem a make toda: máscara de cílios, lápis batom vermelho e um blush que também serve de batom e sombra.\n\nNo site está R$197, e com meu cupom [CUPOM] sai por R$177,30. Te mando o link?",
+"Oi, [NOME]! Já viu o Kit 3 Passos? Máscara, lápis batom e blush num presente só. Meu cupom [CUPOM] ainda tira mais 10%."
+]
+},
+"presentes_natal": {
+"t": "Guia de presentes de Natal",
+"m": [
+"Presente de Natal pra mulher 50+ tem pra todo bolso na Le Moritz: lápis batom, creme antirrugas, sérum redutor e até kit com nécessaire. Meu cupom [CUPOM] tira mais 10%. Me chama que eu te ajudo a escolher!",
+"Oi, amiga! Tá procurando presente de Natal pra mãe, sogra ou amiga?\n\nA Le Moritz tem opção pra cada valor: até R$100 tem o lápis batom, até R$150 o creme antirrugas, até R$200 o sérum redutor e até R$350 o kit com nécessaire.\n\nMeu cupom [CUPOM] ainda dá mais 10%. Me fala quanto quer gastar que eu te ajudo.",
+"Oi, [NOME]! Lembrei de você pro Natal: se quiser presentear alguém, a Le Moritz tem kit e produto pra cada valor. Meu cupom [CUPOM] tira mais 10%."
 ]
 }
 };
