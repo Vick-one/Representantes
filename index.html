@@ -822,7 +822,7 @@ details .corpo{padding:0 0 16px}
   <div class="des-tabs">
     <button class="dt-on" onclick="desTab('regras',this)">Regras</button>
     <button onclick="desTab('msgs',this)">Mensagens</button>
-    <button onclick="desTab('imgs',this)">Imagens &middot; Natal</button>
+    <button onclick="desTab('imgs',this)">Imagens</button>
   </div>
 
   <div class="des-tab-panel dt-vis" id="dt-regras">
@@ -979,20 +979,298 @@ details .corpo{padding:0 0 16px}
   <div class="mat-des" id="mat-des" data-mat="sim">
     <div class="mat-cx">
       <div>
-        <span class="olho">Material &middot; Natal</span>
+        <span class="olho">Material &middot; Dezembro</span>
         <h2>Imagens para enviar</h2>
-        <p class="so-com">Pre&ccedil;os conferidos no site em 11/12. Baixe a imagem no celular e mande junto com a mensagem. Toque em Textos prontos para copiar o texto com o seu cupom.</p>
+        <p class="so-com">Pre&ccedil;os conferidos no site em 14/12. Baixe a imagem no celular e mande junto com a mensagem. Toque em Textos prontos para copiar o texto com o seu cupom.</p>
         <p class="so-sem">As imagens de Natal entram aqui assim que ficarem prontas.</p>
       </div>
     </div>
 
     <div class="filtro-pecas">
-      <button class="on" onclick="filtrarPecas('todos',this)">Todos <span style="opacity:.55">(22)</span></button>
+      <button class="on" onclick="filtrarPecas('todos',this)">Todos <span style="opacity:.55">(45)</span></button>
+      <button onclick="filtrarPecas('kits',this)">Kits <span style="opacity:.55">(5)</span></button>
+      <button onclick="filtrarPecas('unitarios',this)">Produtos em 3x <span style="opacity:.55">(18)</span></button>
       <button onclick="filtrarPecas('natal',this)">Presentes de Natal <span style="opacity:.55">(5)</span></button>
-      <button onclick="filtrarPecas('produtos',this)">Produtos <span style="opacity:.55">(17)</span></button>
+      <button onclick="filtrarPecas('produtos',this)">Produtos de Natal <span style="opacity:.55">(17)</span></button>
     </div>
 
     <div class="pecas">
+      <article class="peca vertical" data-cat="kits">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez_kit_1_kit_3_passos_levitacao.webp" alt="Kit 3 Passos &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Kit 3 Passos</b>
+          <span class="d">De R$421 por R$197 no site. 3x R$59,10 com cupom.</span>
+          <a class="cta" href="imagens/dez_kit_1_kit_3_passos_levitacao.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('kit_3_passos')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="kits">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez_kit_2_kit_cliente_premium_holofote.webp" alt="Kit Cliente Premium &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Kit Cliente Premium</b>
+          <span class="d">De R$785 por R$327 no site. 3x R$98,10 com cupom.</span>
+          <a class="cta" href="imagens/dez_kit_2_kit_cliente_premium_holofote.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('kit_cliente_premium')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="kits">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez_kit_3_kit_viagem_necessaire.webp" alt="Kit Viagem &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Kit Viagem</b>
+          <span class="d">De R$638 por R$297 no site. 3x R$89,10 com cupom.</span>
+          <a class="cta" href="imagens/dez_kit_3_kit_viagem_necessaire.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('kit_viagem')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="kits">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez_kit_4_kit_6_sticks_tipografia.webp" alt="Kit 6 Sticks de Cor &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Kit 6 Sticks de Cor</b>
+          <span class="d">De R$882 por R$297 no site. 3x R$89,10 com cupom.</span>
+          <a class="cta" href="imagens/dez_kit_4_kit_6_sticks_tipografia.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('kit_6_sticks_de_cor')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="kits">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez_kit_5_monte_seu_kit_escada.webp" alt="Monte Seu Kit &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Monte Seu Kit</b>
+          <span class="d">2 produtos 15% · 3: 25% · 4: 35% · 5 ou mais: 45%. Mais 10% com cupom.</span>
+          <a class="cta" href="imagens/dez_kit_5_monte_seu_kit_escada.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('desconto_progressivo')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="unitarios">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez_01_serum_redutor_podios.webp" alt="Sérum Redutor · Pódio &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Sérum Redutor · Pódio</b>
+          <span class="d">De R$197 por R$177 no site. 3x R$53,10 com cupom.</span>
+          <a class="cta" href="imagens/dez_01_serum_redutor_podios.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('serum_redutor')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="unitarios">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez_02_serum_redutor_holofote.webp" alt="Sérum Redutor · Holofote &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Sérum Redutor · Holofote</b>
+          <span class="d">De R$197 por R$177 no site. 3x R$53,10 com cupom.</span>
+          <a class="cta" href="imagens/dez_02_serum_redutor_holofote.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('serum_redutor')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="unitarios">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez_03_serum_olhos_holofote.webp" alt="Sérum Revitalizador de Olhos &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Sérum Revitalizador de Olhos</b>
+          <span class="d">De R$147 por R$127 no site. 3x R$38,10 com cupom.</span>
+          <a class="cta" href="imagens/dez_03_serum_olhos_holofote.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('serum_olhos')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="unitarios">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez_04_mascara_holofote.webp" alt="Máscara de Cílios Regenerativa &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Máscara de Cílios Regenerativa</b>
+          <span class="d">De R$147 por R$117 no site. 3x R$35,10 com cupom.</span>
+          <a class="cta" href="imagens/dez_04_mascara_holofote.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('mascara_cilios')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="unitarios">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez_05_stick_pes_holofote.webp" alt="Stick Hidratante Reparador para Pés &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Stick Hidratante Reparador para Pés</b>
+          <span class="d">De R$197 por R$167 no site. 3x R$50,10 com cupom.</span>
+          <a class="cta" href="imagens/dez_05_stick_pes_holofote.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('stick_pes')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="unitarios">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez_06_tonico_podios.webp" alt="Tônico Essência Hidratante 8 em 1 &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Tônico Essência Hidratante 8 em 1</b>
+          <span class="d">De R$147 por R$127 no site. 3x R$38,10 com cupom.</span>
+          <a class="cta" href="imagens/dez_06_tonico_podios.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('tonico_8_em_1')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="unitarios">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez_07_colageno_holofote.webp" alt="Colágeno + Ácido Hialurônico &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Colágeno + Ácido Hialurônico</b>
+          <span class="d">De R$247 por R$187 no site. 3x R$56,10 com cupom.</span>
+          <a class="cta" href="imagens/dez_07_colageno_holofote.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('colageno')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="unitarios">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez_08_creme_podios.webp" alt="Creme Antirrugas Multicamadas &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Creme Antirrugas Multicamadas</b>
+          <span class="d">De R$147 por R$117 no site. 3x R$35,10 com cupom.</span>
+          <a class="cta" href="imagens/dez_08_creme_podios.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('creme_multicamadas')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="unitarios">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez_09_mousse_podios.webp" alt="Mousse de Limpeza Revitalizante &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Mousse de Limpeza Revitalizante</b>
+          <span class="d">De R$147 por R$97 no site. 3x R$29,10 com cupom.</span>
+          <a class="cta" href="imagens/dez_09_mousse_podios.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('mousse_limpeza')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="unitarios">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez_10_stick_fps50_podios.webp" alt="Stick Hidratante FPS 50 &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Stick Hidratante FPS 50</b>
+          <span class="d">De R$147 por R$97 no site. 3x R$29,10 com cupom.</span>
+          <a class="cta" href="imagens/dez_10_stick_fps50_podios.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('stick_fps_50')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="unitarios">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez_11_stick_retinol_holofote.webp" alt="Stick Rejuvenescedor Noturno &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Stick Rejuvenescedor Noturno</b>
+          <span class="d">De R$147 por R$97 no site. 3x R$29,10 com cupom.</span>
+          <a class="cta" href="imagens/dez_11_stick_retinol_holofote.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('stick_retinol')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="unitarios">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez_12_pincel_holofote.webp" alt="Pincel 9 em 1 Multifuncional &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Pincel 9 em 1 Multifuncional</b>
+          <span class="d">De R$147 por R$87 no site. 3x R$26,10 com cupom.</span>
+          <a class="cta" href="imagens/dez_12_pincel_holofote.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('pincel_9_em_1')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="unitarios">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez_13_lapis_batom_podios.webp" alt="Lápis Batom Ultra Precisão &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Lápis Batom Ultra Precisão</b>
+          <span class="d">De R$127 por R$97 no site. 3x R$29,10 com cupom.</span>
+          <a class="cta" href="imagens/dez_13_lapis_batom_podios.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('lapis_batom')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="unitarios">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez_14_stick_rosa_mauve_podios.webp" alt="Stick Blush Rosa Mauve &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Stick Blush Rosa Mauve</b>
+          <span class="d">De R$147 por R$87 no site. 3x R$26,10 com cupom.</span>
+          <a class="cta" href="imagens/dez_14_stick_rosa_mauve_podios.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('stick_rosa_mauve')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="unitarios">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez_15_stick_coral_podios.webp" alt="Stick Blush Coral &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Stick Blush Coral</b>
+          <span class="d">De R$147 por R$87 no site. 3x R$26,10 com cupom.</span>
+          <a class="cta" href="imagens/dez_15_stick_coral_podios.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('stick_coral')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="unitarios">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez_16_stick_rose_podios.webp" alt="Stick Iluminador Rosê &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Stick Iluminador Rosê</b>
+          <span class="d">De R$147 por R$87 no site. 3x R$26,10 com cupom.</span>
+          <a class="cta" href="imagens/dez_16_stick_rose_podios.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('stick_iluminador_rose')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="unitarios">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez_17_stick_terracota_holofote.webp" alt="Stick Blush Terracota &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Stick Blush Terracota</b>
+          <span class="d">De R$147 por R$87 no site. 3x R$26,10 com cupom.</span>
+          <a class="cta" href="imagens/dez_17_stick_terracota_holofote.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('stick_terracota')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="unitarios">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez_18_stick_marrom_cafe_holofote.webp" alt="Stick Blush Marrom Café &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Stick Blush Marrom Café</b>
+          <span class="d">De R$147 por R$87 no site. 3x R$26,10 com cupom.</span>
+          <a class="cta" href="imagens/dez_18_stick_marrom_cafe_holofote.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('stick_marrom_cafe')">Textos prontos</button>
+        </div>
+      </article>
       <article class="peca vertical" data-cat="natal">
         <div class="th" onclick="abrirLupa(this)">
           <img src="imagens/natal_monte_seu_kit.webp" alt="Monte seu Kit de Natal &#8211; Natal Le Moritz" loading="lazy">
@@ -1967,9 +2245,9 @@ var TX_PECA = {
 "kit_6_sticks_de_cor": {
 "t": "Kit 6 Sticks de Cor",
 "m": [
-"A make inteira em 6 sticks, e é o maior desconto da Le Moritz. Meu cupom [CUPOM] ainda tira mais 10%.",
-"Oi, amiga! Esse é o maior desconto da Le Moritz, aí lembrei de te mandar.\n\nSão 6 sticks: 4 blushes e 2 iluminadores, que também viram batom e sombra. Você espalha com o dedo e não marca as linhas.\n\nE meu cupom [CUPOM] ainda tira mais 10%. Quer o link?",
-"Oi, [NOME]! Se você gostou do stick, imagina as 6 cores. O kit tá com o maior desconto da Le Moritz, e meu cupom [CUPOM] ainda dá mais 10%."
+"A make inteira em 6 sticks: 5 cores multifuncionais + Stick Hidratante FPS 50. De R$882 por R$297 no site, e meu cupom [CUPOM] ainda tira mais 10%. Me chama!",
+"Oi, amiga! Lembrei de você.\n\nO Kit 6 Sticks da Le Moritz tá de R$882 por R$297: são 5 cores que viram blush, batom, sombra e contorno, mais o Stick Hidratante FPS 50. Você espalha com o dedo, sem técnica.\n\nE meu cupom [CUPOM] ainda tira mais 10%. Quer o link?",
+"Oi, [NOME]! Se você gostou do stick, o kit com os 6 tá de R$882 por R$297 no site, e meu cupom [CUPOM] ainda dá mais 10%."
 ]
 },
 "kit_completo_pele_madura": {
