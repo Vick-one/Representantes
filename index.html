@@ -482,7 +482,7 @@ details .corpo{padding:0 0 16px}
 .wpp-area .wpp-b:hover{transform:scale(1.01)}
 .wpp-area .wpp-b:active{background:#c8edb0}
 .wpp-area .wpp-num{font-size:10px;font-weight:700;color:#075e54;text-transform:uppercase;letter-spacing:.05em;margin-bottom:3px}
-.wpp-area .wpp-txt{font-size:13px;line-height:1.55;color:#303030}
+.wpp-area .wpp-txt{font-size:13px;line-height:1.55;color:#303030;white-space:pre-line}
 .wpp-area .wpp-txt .cup{background:rgba(7,94,84,.15);color:#075e54;font-weight:700;padding:1px 5px;border-radius:2px}
 .wpp-area .wpp-time{text-align:right;font-size:10px;color:#8696a0;margin-top:3px}
 .wpp-area .wpp-cp{display:none;position:absolute;top:6px;right:8px;background:rgba(7,94,84,.15);color:#075e54;border:none;padding:3px 8px;border-radius:4px;font-family:var(--ss);font-size:10px;font-weight:700;cursor:pointer}
@@ -2559,6 +2559,18 @@ function copiar(t, aviso){
 /* ---------- mensagens do desafio (estilo WhatsApp) ---------- */
 var DES_MSG = [];
 var DES_WPP = [
+  {g:"Dezembro · Status e stories",t:"Kits de até 66% OFF",x:"A Le Moritz tá com kits de até 66% OFF e produtos para peles maduras em até 3x sem juros 💜\nCom o meu cupom [CUPOM] você ainda ganha mais 10% de desconto:\nhttps://www.lemoritz.com.br/\nQuer ajuda pra escolher? Me chama!"},
+  {g:"Dezembro · Status e stories",t:"Sua pele mudou?",x:"Sua pele mudou e os produtos de sempre já não funcionam? A Le Moritz faz skincare e maquiagem só para peles maduras, e tá com ofertas de Natal 🎁\nDeixei uma delas na imagem. No site tem muito mais, e com o meu cupom [CUPOM] você ganha mais 10% de desconto:\nhttps://www.lemoritz.com.br/"},
+  {g:"Dezembro · Status e stories",t:"8 em cada 10 compram de novo",x:"8 em cada 10 clientes da Le Moritz compram de novo 💜 É skincare e maquiagem feitos para peles maduras, com frete grátis acima de R$199 e garantia de 90 dias.\nUsa o meu cupom [CUPOM] e ganha mais 10% de desconto:\nhttps://www.lemoritz.com.br/\nDúvida sobre algum produto? Pode me chamar!"},
+  {g:"Dezembro · Amiga que estava interessada",t:"Lembra que você me perguntou?",x:"Oi, amiga! Lembra que você me perguntou da Le Moritz? Agora tá valendo muito a pena: os produtos estão com desconto e tem kit com até 66% OFF 💜\nTe mandei a oferta na imagem. Com o meu cupom [CUPOM] você ainda ganha mais 10% no site:\nhttps://www.lemoritz.com.br/\nQuer que eu te ajude a escolher?"},
+  {g:"Dezembro · Amiga que estava interessada",t:"Separei essa oferta pra você",x:"Oi, amiga! Tudo bem? Separei essa oferta pra você, que tava de olho na Le Moritz 😊\nDá pra parcelar em até 3x sem juros, e com o meu cupom [CUPOM] você ganha mais 10% de desconto:\nhttps://www.lemoritz.com.br/\nQualquer dúvida, me chama que eu te explico!"},
+  {g:"Dezembro · Amiga que estava interessada",t:"Ainda tá pensando?",x:"Oi, amiga! Ainda tá pensando na Le Moritz? Olha essa oferta 💜\nA marca tem garantia de 90 dias: se você não gostar, eles devolvem 100% do dinheiro. Dá pra testar sem medo.\nCom o meu cupom [CUPOM] você ainda ganha mais 10%:\nhttps://www.lemoritz.com.br/"},
+  {g:"Dezembro · Contato que pode se interessar",t:"Lembrei de você",x:"Oi, [NOME]! Como você tá? Lembrei de você quando vi as ofertas da Le Moritz, uma marca de skincare e maquiagem feita só para peles maduras 💜\nTe mandei uma das promoções na imagem, mas no site tem bem mais. Usando o meu cupom [CUPOM], você ganha mais 10% de desconto:\nhttps://www.lemoritz.com.br/"},
+  {g:"Dezembro · Contato que pode se interessar",t:"Posso te mostrar uma coisa?",x:"Oi, [NOME]! Tudo bem? Posso te mostrar uma coisa? A Le Moritz faz produtos pensados pra pele madura, que é mais fininha e ressecada, e tá com kits de até 66% OFF 😊\nCom o meu cupom [CUPOM] você ganha mais 10% de desconto no site:\nhttps://www.lemoritz.com.br/\nSe quiser, te ajudo a escolher!"},
+  {g:"Dezembro · Contato que pode se interessar",t:"Frete grátis e 3x sem juros",x:"Oi, [NOME]! Vi que você gosta de se cuidar e lembrei de te mandar essa oferta da Le Moritz 💜 Tem frete grátis acima de R$199 e dá pra parcelar em até 3x sem juros.\nCom o meu cupom [CUPOM], você ganha mais 10% de desconto:\nhttps://www.lemoritz.com.br/\nFicou com alguma dúvida? Pode me chamar!"},
+  {g:"Dezembro · Quem já comprou com você",t:"Hora de repor",x:"Oi, [NOME]! Tudo bem? Tá gostando dos produtos da Le Moritz? 💜 Se algum estiver acabando, agora é uma ótima hora pra repor: tem kit com até 66% OFF.\nCom o meu cupom [CUPOM] você ganha mais 10% de desconto:\nhttps://www.lemoritz.com.br/"},
+  {g:"Dezembro · Quem já comprou com você",t:"Presentes de Natal",x:"Oi, [NOME]! Já pensou nos presentes de Natal? 🎁 A Le Moritz tá com kits prontos pra presentear, e você já conhece a qualidade.\nTe mandei uma das ofertas na imagem. Com o meu cupom [CUPOM] você ainda ganha mais 10%:\nhttps://www.lemoritz.com.br/"},
+  {g:"Dezembro · Quem já comprou com você",t:"Monte Seu Kit",x:"Oi, [NOME]! Lembrei de você 💜 No Monte Seu Kit da Le Moritz, quanto mais produtos você leva, maior o desconto: com 5 ou mais sai 45% OFF.\nDá pra juntar o que você já usa com o que quer testar, e o meu cupom [CUPOM] ainda dá mais 10%:\nhttps://www.lemoritz.com.br/"},
   {g:"Status do WhatsApp",t:"Skincare e make para pele madura",x:"Skincare e maquiagem pensados para pele madura, com 10% de desconto usando meu cupom [CUPOM]. Quer conhecer a Le Moritz? Me chama!"},
   {g:"Status do WhatsApp",t:"Separei algumas ofertas",x:"Separei algumas ofertas da Le Moritz pra compartilhar por aqui, se algum produto chamar sua atenção, me chama que te conto mais e te passo meu desconto!"},
   {g:"Status do WhatsApp",t:"Procurando um cuidado ou uma make nova?",x:"Procurando um cuidado para a pele ou uma maquiagem nova? A Le Moritz é voltada para peles maduras, e com meu cupom [CUPOM] você economiza 10% na compra."},
@@ -2603,6 +2615,7 @@ function copiarDesafioWpp(k){
   if (!m) return;
   copiar(m.x.replace(/\[CUPOM\]|\[SEUCUPOM\]|\bSEUCUPOM\b/gi, cupom), "Mensagem copiada ✔");
 }
+function wppHora(k){ var t = 14*60 + 31 + k; return Math.floor(t/60) + ":" + String(t%60).padStart(2,"0"); }
 function msgDesafio(){
   var alvo = document.getElementById("msg-desafio");
   if (!alvo) return;
@@ -2620,7 +2633,7 @@ function msgDesafio(){
       '<button class="wpp-cp" onclick="event.stopPropagation();copiarDesafioWpp('+k+')">Copiar</button>' +
       '<div class="wpp-num">' + num + ' · ' + esc(m.t) + '</div>' +
       '<div class="wpp-txt">' + txt + '</div>' +
-      '<div class="wpp-time">14:' + String(31+k).padStart(2,"0") + ' ✓✓</div></div>';
+      '<div class="wpp-time">' + wppHora(k) + ' ✓✓</div></div>';
   }
   html += '</div>';
   alvo.innerHTML = html;
@@ -2638,7 +2651,7 @@ function msgDesafioFull(){
           + '<button class="wpp-cp" onclick="event.stopPropagation();copiarDesafioWpp(' + k + ')">Copiar</button>'
           + '<div class="wpp-num">' + String(k+1).padStart(2,"0") + ' · ' + esc(m.t) + '</div>'
           + '<div class="wpp-txt">' + txt + '</div>'
-          + '<div class="wpp-time">14:' + String(31+k).padStart(2,"0") + ' ✓✓</div></div>';
+          + '<div class="wpp-time">' + wppHora(k) + ' ✓✓</div></div>';
   }
   html += '</div>';
   alvo.innerHTML = html;
