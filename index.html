@@ -537,6 +537,7 @@ details .corpo{padding:0 0 16px}
 .pecas.uma{grid-template-columns:minmax(0,330px)}
 .peca.vertical .th{aspect-ratio:1}
 .peca.vertical .th img{object-fit:cover}
+.peca.story .th img{object-fit:contain}
 .filtro-pecas{display:flex;gap:8px;margin:18px 0 0;flex-wrap:wrap}
 .filtro-pecas button{font-family:var(--ss);font-size:13.5px;font-weight:600;padding:7px 16px;border-radius:20px;border:1.5px solid var(--linha);background:#fff;color:var(--fraca);cursor:pointer;transition:all .2s}
 .filtro-pecas button.on{background:var(--vinho);color:#fff;border-color:var(--vinho)}
@@ -981,13 +982,14 @@ details .corpo{padding:0 0 16px}
       <div>
         <span class="olho">Material &middot; Dezembro</span>
         <h2>Imagens para enviar</h2>
-        <p class="so-com">Pre&ccedil;os conferidos no site em 14/12. Baixe a imagem no celular e mande junto com a mensagem. Toque em Textos prontos para copiar o texto com o seu cupom.</p>
+        <p class="so-com">Pre&ccedil;os conferidos no site em 15/12. Nas imagens com o bot&atilde;o &ldquo;Use o meu cupom&rdquo; e o espa&ccedil;o em branco, escreva o seu cupom no espa&ccedil;o antes de postar. Baixe a imagem no celular e mande junto com a mensagem. Toque em Textos prontos para copiar o texto com o seu cupom.</p>
         <p class="so-sem">As imagens de Natal entram aqui assim que ficarem prontas.</p>
       </div>
     </div>
 
     <div class="filtro-pecas">
-      <button class="on" onclick="filtrarPecas('todos',this)">Todos <span style="opacity:.55">(45)</span></button>
+      <button class="on" onclick="filtrarPecas('todos',this)">Todos <span style="opacity:.55">(64)</span></button>
+      <button onclick="filtrarPecas('marmore',this)">Novas <span style="opacity:.55">(19)</span></button>
       <button onclick="filtrarPecas('kits',this)">Kits <span style="opacity:.55">(5)</span></button>
       <button onclick="filtrarPecas('unitarios',this)">Produtos em 3x <span style="opacity:.55">(18)</span></button>
       <button onclick="filtrarPecas('natal',this)">Presentes de Natal <span style="opacity:.55">(5)</span></button>
@@ -995,6 +997,234 @@ details .corpo{padding:0 0 16px}
     </div>
 
     <div class="pecas">
+      <article class="peca vertical" data-cat="marmore">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez2_monte_seu_kit_marmore.webp" alt="Monte Seu Kit · Feed &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Monte Seu Kit · Feed</b>
+          <span class="d">2 produtos 15% · 3: 25% · 4: 35% · 5 ou mais: 45%. Mais 10% com cupom.</span>
+          <a class="cta" href="imagens/dez2_monte_seu_kit_marmore.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('desconto_progressivo')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical story" data-cat="marmore">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez2_monte_seu_kit_marmore_story.webp" alt="Monte Seu Kit · Story e status &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Monte Seu Kit · Story e status</b>
+          <span class="d">2 produtos 15% · 3: 25% · 4: 35% · 5 ou mais: 45%. Mais 10% com cupom.</span>
+          <a class="cta" href="imagens/dez2_monte_seu_kit_marmore_story.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('desconto_progressivo')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="marmore">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez2_marmore_01_serum_redutor.webp" alt="Sérum Redutor Instantâneo de Linhas &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Sérum Redutor Instantâneo de Linhas</b>
+          <span class="d">De R$197 por R$177 no site. 3x R$53,10 com cupom.</span>
+          <a class="cta" href="imagens/dez2_marmore_01_serum_redutor.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('serum_redutor')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="marmore">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez2_marmore_02_serum_olhos.webp" alt="Sérum Revitalizador de Olhos &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Sérum Revitalizador de Olhos</b>
+          <span class="d">De R$147 por R$127 no site. 3x R$38,10 com cupom.</span>
+          <a class="cta" href="imagens/dez2_marmore_02_serum_olhos.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('serum_olhos')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="marmore">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez2_marmore_03_mascara.webp" alt="Máscara de Cílios Regenerativa &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Máscara de Cílios Regenerativa</b>
+          <span class="d">De R$147 por R$117 no site. 3x R$35,10 com cupom.</span>
+          <a class="cta" href="imagens/dez2_marmore_03_mascara.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('mascara_cilios')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="marmore">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez2_marmore_04_stick_pes.webp" alt="Stick Hidratante Reparador para Pés &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Stick Hidratante Reparador para Pés</b>
+          <span class="d">De R$197 por R$167 no site. 3x R$50,10 com cupom.</span>
+          <a class="cta" href="imagens/dez2_marmore_04_stick_pes.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('stick_pes')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="marmore">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez2_marmore_05_tonico.webp" alt="Tônico Essência Hidratante 8 em 1 &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Tônico Essência Hidratante 8 em 1</b>
+          <span class="d">De R$147 por R$127 no site. 3x R$38,10 com cupom.</span>
+          <a class="cta" href="imagens/dez2_marmore_05_tonico.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('tonico_8_em_1')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="marmore">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez2_marmore_06_colageno.webp" alt="Colágeno + Ácido Hialurônico &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Colágeno + Ácido Hialurônico</b>
+          <span class="d">De R$247 por R$187 no site. 3x R$56,10 com cupom.</span>
+          <a class="cta" href="imagens/dez2_marmore_06_colageno.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('colageno')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="marmore">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez2_marmore_07_creme.webp" alt="Creme Antirrugas Multicamadas &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Creme Antirrugas Multicamadas</b>
+          <span class="d">De R$147 por R$117 no site. 3x R$35,10 com cupom.</span>
+          <a class="cta" href="imagens/dez2_marmore_07_creme.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('creme_multicamadas')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="marmore">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez2_marmore_08_mousse.webp" alt="Mousse de Limpeza Revitalizante &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Mousse de Limpeza Revitalizante</b>
+          <span class="d">De R$147 por R$97 no site. 3x R$29,10 com cupom.</span>
+          <a class="cta" href="imagens/dez2_marmore_08_mousse.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('mousse_limpeza')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="marmore">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez2_marmore_09_stick_fps50.webp" alt="Stick Hidratante FPS 50 &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Stick Hidratante FPS 50</b>
+          <span class="d">De R$147 por R$97 no site. 3x R$29,10 com cupom.</span>
+          <a class="cta" href="imagens/dez2_marmore_09_stick_fps50.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('stick_fps_50')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="marmore">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez2_marmore_10_stick_retinol.webp" alt="Stick Rejuvenescedor Noturno &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Stick Rejuvenescedor Noturno</b>
+          <span class="d">De R$147 por R$97 no site. 3x R$29,10 com cupom.</span>
+          <a class="cta" href="imagens/dez2_marmore_10_stick_retinol.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('stick_retinol')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="marmore">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez2_marmore_11_pincel.webp" alt="Pincel 9 em 1 Multifuncional &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Pincel 9 em 1 Multifuncional</b>
+          <span class="d">De R$147 por R$87 no site. 3x R$26,10 com cupom.</span>
+          <a class="cta" href="imagens/dez2_marmore_11_pincel.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('pincel_9_em_1')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="marmore">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez2_marmore_12_lapis_batom.webp" alt="Lápis Batom Ultra Precisão &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Lápis Batom Ultra Precisão</b>
+          <span class="d">De R$127 por R$97 no site. 3x R$29,10 com cupom.</span>
+          <a class="cta" href="imagens/dez2_marmore_12_lapis_batom.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('lapis_batom')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="marmore">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez2_marmore_13_stick_rosa_mauve.webp" alt="Stick Blush Rosa Mauve &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Stick Blush Rosa Mauve</b>
+          <span class="d">De R$147 por R$87 no site. 3x R$26,10 com cupom.</span>
+          <a class="cta" href="imagens/dez2_marmore_13_stick_rosa_mauve.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('stick_rosa_mauve')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="marmore">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez2_marmore_14_stick_coral.webp" alt="Stick Blush Coral &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Stick Blush Coral</b>
+          <span class="d">De R$147 por R$87 no site. 3x R$26,10 com cupom.</span>
+          <a class="cta" href="imagens/dez2_marmore_14_stick_coral.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('stick_coral')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="marmore">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez2_marmore_15_stick_rose.webp" alt="Stick Iluminador Rosê &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Stick Iluminador Rosê</b>
+          <span class="d">De R$147 por R$87 no site. 3x R$26,10 com cupom.</span>
+          <a class="cta" href="imagens/dez2_marmore_15_stick_rose.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('stick_iluminador_rose')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="marmore">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez2_marmore_16_stick_terracota.webp" alt="Stick Blush Terracota &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Stick Blush Terracota</b>
+          <span class="d">De R$147 por R$87 no site. 3x R$26,10 com cupom.</span>
+          <a class="cta" href="imagens/dez2_marmore_16_stick_terracota.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('stick_terracota')">Textos prontos</button>
+        </div>
+      </article>
+      <article class="peca vertical" data-cat="marmore">
+        <div class="th" onclick="abrirLupa(this)">
+          <img src="imagens/dez2_marmore_17_stick_marrom_cafe.webp" alt="Stick Blush Marrom Café &#8211; Le Moritz" loading="lazy">
+          <span class="tipo">Imagem</span>
+        </div>
+        <div class="c">
+          <b>Stick Blush Marrom Café</b>
+          <span class="d">De R$147 por R$87 no site. 3x R$26,10 com cupom.</span>
+          <a class="cta" href="imagens/dez2_marmore_17_stick_marrom_cafe.webp" download>Baixar a imagem</a>
+          <button class="cta vazio tx-bt" onclick="abrirTextos('stick_marrom_cafe')">Textos prontos</button>
+        </div>
+      </article>
       <article class="peca vertical" data-cat="kits">
         <div class="th" onclick="abrirLupa(this)">
           <img src="imagens/dez_kit_1_kit_3_passos_levitacao.webp" alt="Kit 3 Passos &#8211; Le Moritz" loading="lazy">
